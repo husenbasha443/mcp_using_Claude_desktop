@@ -1,10 +1,18 @@
+"""
+Math tools for Claude MCP server.
+
+Provides basic arithmetic operations.
+"""
+
 def register(app):
-    @app.tool()
-    def add(a: int, b: int) -> int:
-        """Add two numbers"""
-        return a + b
+    """Register math tools with the MCP app."""
 
     @app.tool()
-    def multiply(a: int, b: int) -> int:
-        """Multiply two numbers"""
-        return a * b
+    def add(first_number: int, second_number: int) -> int:
+        """Add two integers."""
+        return first_number + second_number
+
+    @app.tool()
+    def multiply(first_number: int, second_number: int) -> int:
+        """Multiply two integers."""
+        return first_number * second_number

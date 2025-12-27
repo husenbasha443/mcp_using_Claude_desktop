@@ -1,4 +1,5 @@
 def register(app):
+    """Airbnb register"""
     @app.tool()
     def airbnb_search(city: str, guests: int):
         """Simulated Airbnb search"""
