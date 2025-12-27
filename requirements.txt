@@ -1,0 +1,6 @@
+mcp
+requests
+duckduckgo-search
+wikipedia
+arxiv
+python-dotenv
